@@ -143,11 +143,11 @@ interpretation boundary.
 
 ```text
 data/                         Synthetic demo data and empty user templates
-assets/                       Generated recruiter-facing visual summary
+assets/                       Generated visual summary
 scripts/                      Optional visual renderer
 src/fragrance_intelligence/   Validation, analytics, recommender, and CLI
 tests/                        Unit, integration, and publication-safety checks
-README.md                     Recruiter-facing overview and first run
+README.md                     Overview and first run
 VISUAL_SUMMARY_DESIGN.md       Chart contract and claim boundary
 DATA_MODEL.md                 Field definitions and relationships
 DATA_AND_USAGE.md             Provenance, ownership, and safe-use rules

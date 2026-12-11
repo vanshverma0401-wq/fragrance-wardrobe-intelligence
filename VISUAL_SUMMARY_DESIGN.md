@@ -1,11 +1,11 @@
 # Visual summary design
 
 Date: 2026-08-10
-Status: Selected recruiter-snapshot design
+Status: Selected summary-snapshot design
 
 ## Options considered
 
-1. **Recruiter snapshot — selected.** One static image combining four KPIs, one
+1. **Summary snapshot — selected.** One static image combining four KPIs, one
    ranked bar chart, one compact coverage comparison, and a synthetic-data note.
    Best for immediate GitHub scanning and grounded in the verified demo outputs.
 2. **Consumer dashboard mockup.** More product-like, but it could imply a deployed
